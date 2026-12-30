@@ -19,7 +19,7 @@ The [PAKDD 2027 Author's Kit](https://www.pakdd2027.org/pages/calls/authors-kit)
 
 ## Where to submit
 
-The submission link will be posted here when the call for papers opens. The [important dates](important-dates.html) page lists all deadlines.
+Papers are submitted through Microsoft CMT. The submission link will be posted here as soon as it is available. The [important dates](important-dates.html) page lists all deadlines.
 
 ## Review
 
