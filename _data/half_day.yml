@@ -1,0 +1,12 @@
+# Block widths on the Program page follow "minutes"; "label" replaces the printed length when it is a range.
+- session: Keynote and questions
+  minutes: 45
+  label: 35 to 45 min
+- session: Paper talks
+  minutes: 60
+- session: Break
+  minutes: 20
+- session: Posters
+  minutes: 45
+- session: Case discussion
+  minutes: 50

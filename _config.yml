@@ -1,0 +1,24 @@
+title: TRACE 2027
+tagline: The PAKDD Workshop on Trustworthy AI and Data Mining for Space
+description: >-
+  Workshop on trustworthy AI and data mining for space data, across Earth observation,
+  space science and mission operations. PAKDD 2027, Wellington, New Zealand.
+
+# Shown at the top of every page. Delete this line once PAKDD accepts the workshop.
+notice: TRACE is a proposed PAKDD 2027 workshop. PAKDD announces accepted workshops on 22 January 2027.
+
+url: https://nuwangunasekara.github.io
+baseurl: /trace-2027-workshop
+theme: null
+
+defaults:
+  - scope:
+      path: ""
+      type: pages
+    values:
+      layout: default
+
+# In the repository, but not published on the site
+exclude:
+  - README.md
+  - TRACE-2027-Workshop-Proposal.pdf
