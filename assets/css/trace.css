@@ -98,7 +98,7 @@ section { padding-block: clamp(48px, 6vw, 80px); }
 .about { padding-top: 0; }
 .about p + p { margin-top: 18px; }
 
-.timeline { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); margin-top: 36px; padding: 0; list-style: none; }
+.timeline { display: grid; grid-auto-flow: column; grid-auto-columns: minmax(0, 1fr); margin-top: 36px; padding: 0; list-style: none; }
 .timeline li { position: relative; padding: 38px 16px 0 0; line-height: 1.4; }
 .timeline li::before { content: ""; position: absolute; left: 0; right: 0; top: 10px; height: 4px; background: var(--trace); }
 .timeline li:last-child::before { right: auto; width: 12px; }
@@ -177,7 +177,7 @@ tr:first-child > * { padding-top: 0; }
 }
 
 @media (max-width: 899px) {
-  .timeline { grid-template-columns: minmax(0, 1fr); margin-top: 28px; }
+  .timeline { grid-auto-flow: row; margin-top: 28px; }
   .timeline li { padding: 0 0 26px 42px; }
   .timeline li:last-child { padding-bottom: 0; }
   .timeline li::before { left: 10px; right: auto; top: 12px; bottom: -12px; width: 4px; height: auto; }
